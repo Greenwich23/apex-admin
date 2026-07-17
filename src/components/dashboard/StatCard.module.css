@@ -1,0 +1,60 @@
+.card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: var(--space-lg);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.label {
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+.iconChip {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.green {
+  background: rgba(34, 197, 94, 0.12);
+  color: #15803d;
+}
+
+.orange {
+  background: rgba(255, 122, 0, 0.12);
+  color: var(--orange);
+}
+
+.blue {
+  background: rgba(99, 102, 241, 0.12);
+  color: #4f46e5;
+}
+
+.navy {
+  background: rgba(10, 37, 64, 0.1);
+  color: var(--navy);
+}
+
+.value {
+  font-size: var(--large-text);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.footer {
+  margin-top: var(--space-sm);
+  font-size: 13px;
+  color: var(--text-soft);
+}

@@ -1,0 +1,140 @@
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: var(--space-xl);
+}
+
+.formWrap {
+  width: 100%;
+  max-width: 440px;
+  padding: var(--space-xl);
+}
+
+.wordmark {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: var(--space-xl);
+}
+
+.wordmarkOrange {
+  color: var(--orange);
+}
+
+.wordmarkNavy {
+  color: var(--navy);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.formError {
+  background: #fef2f2;
+  color: var(--error);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.input {
+  height: 48px;
+  padding: 0 var(--space-md);
+  background: #eef2f7;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--orange);
+}
+
+.fieldError {
+  font-size: 13px;
+  color: var(--error);
+}
+
+.submit {
+  height: 52px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--orange);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.submit:hover:not(:disabled) {
+  background: var(--orange-dark);
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.right {
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(135deg, var(--navy), var(--navy-light));
+  padding: var(--space-xl);
+}
+
+.rightContent {
+  max-width: 480px;
+  padding-bottom: var(--space-xl);
+}
+
+.headline {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: var(--space-md);
+}
+
+.subtext {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .right {
+    display: none;
+  }
+
+  .left {
+    padding: var(--space-md);
+  }
+}

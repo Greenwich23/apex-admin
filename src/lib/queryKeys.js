@@ -1,0 +1,18 @@
+export const queryKeys = {
+  auth: ["auth", "me"],
+  dashboard: ["dashboard"],
+  products: (filters) => ["products", filters],
+  product: (id) => ["product", id],
+  orders: (filters) => ["orders", filters],
+  order: (id) => ["order", id],
+  coupons: (filters) => ["coupons", filters],
+  customers: (filters) => ["customers", filters],
+  customer: (id) => ["customer", id],
+  returns: (filters) => ["returns", filters],
+  tickets: (filters) => ["tickets", filters],
+  ticket: (id) => ["ticket", id],
+  categories: ["categories"],
+  brands: ["brands"],
+  sports: ["sports"],
+  fitnessGoals: ["fitnessGoals"],
+};

@@ -1,0 +1,62 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.buttonRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.badgeRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.searchWrap {
+  flex: 1;
+  min-width: 240px;
+}
+
+.debugLine {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.emphasis {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.detailsLink {
+  color: var(--orange);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detailsLink:hover {
+  color: var(--orange-dark);
+}

@@ -1,0 +1,518 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-soft);
+  font-size: 14px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.backLink:hover {
+  color: var(--navy);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.orderRef {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.orderDate {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-top: 2px;
+}
+
+.badges {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.main,
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: var(--space-md);
+}
+
+.muted {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+/* items */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: 48px 1fr auto auto;
+  align-items: center;
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.itemRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.itemThumb {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--text-soft);
+  flex-shrink: 0;
+}
+
+.itemThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.itemName {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.itemSku {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.itemQty {
+  font-size: 14px;
+  color: var(--text-soft);
+  white-space: nowrap;
+}
+
+.itemTotal {
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.totals {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+.totalRowFinal {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  padding-top: 6px;
+}
+
+/* tracking */
+.tracking {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.trackingSummary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.trackingMeta {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.trackingLink {
+  font-size: 13px;
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.trackingLink:hover {
+  color: var(--orange-dark);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-left: 4px;
+}
+
+.timelineItem {
+  display: flex;
+  gap: var(--space-md);
+  position: relative;
+  padding-left: var(--space-md);
+  border-left: 2px solid var(--border);
+  padding-bottom: var(--space-sm);
+}
+
+.timelineItem:last-child {
+  border-left-color: transparent;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -6px;
+  top: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.timelineStatus {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+.timelineDescription {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.timelineDate {
+  font-size: 12px;
+  color: var(--text-soft);
+  margin-top: 2px;
+}
+
+/* sidebar */
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.paymentTotal {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.actionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--border);
+}
+
+.actionBlock:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.actionLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.actionHint {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* tracking form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.optional {
+  color: var(--text-soft);
+  font-weight: 400;
+}
+
+.input {
+  height: 44px;
+  padding: 0 var(--space-md);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--orange);
+}
+
+.fieldError {
+  font-size: 12px;
+  color: var(--error);
+}
+
+/* pages/admin/orders/OrderDetail.module.css - Add these styles */
+
+/* Delivery Agent Section */
+.deliveryAgentInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.agentNameDisplay {
+  font-weight: 600;
+  color: #0a2540;
+  font-size: 15px;
+}
+
+.assignBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.reassignBtn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 7px;
+  border-radius: 10px;
+  color: var(--orange);
+}
+
+/* Make sure the action block styles exist */
+.actionBlock {
+  margin-bottom: 16px;
+}
+
+.actionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.actionLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0a2540;
+  margin-bottom: 8px;
+}
+
+.actionHint {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 4px 0 8px 0;
+}
+
+/* Info list improvements */
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.infoList span {
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.infoList .muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.paymentTotal {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #0a2540 !important;
+  margin-top: 4px;
+}
+
+/* pages/admin/orders/OrderDetail.module.css - Add these new styles */
+
+/* Delivery Agent Section */
+.deliveryAgentInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.agentNameDisplay {
+  font-weight: 600;
+  color: #0a2540;
+  font-size: 15px;
+}
+
+.agentActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+  width: 100%;
+}
+
+.assignBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.reassignBtn {
+  width: 100%;
+  justify-content: center;
+}
+
+.unassignBtn {
+  width: 100%;
+  justify-content: center;
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+  padding: 7px;
+  border-radius: 10px;
+}
+
+.unassignBtn:hover:not(:disabled) {
+  background: #dc2626;
+  color: white;
+  border-color: #dc2626;
+}
+
+/* Action Block */
+.actionBlock {
+  margin-bottom: 16px;
+}
+
+.actionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.actionLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0a2540;
+  margin-bottom: 8px;
+}
+
+.actionHint {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 4px 0 8px 0;
+}
+
+/* Info List */
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.infoList span {
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.infoList .muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.paymentTotal {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #0a2540 !important;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

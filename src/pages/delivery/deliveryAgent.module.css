@@ -1,0 +1,328 @@
+/* pages/admin/delivery/DeliveryAgent.module.css */
+
+.page {
+  padding: 24px;
+  width: 100%;
+}
+
+.searchWrap {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Name Cell */
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatarWrapper {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatarPlaceholder {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  text-transform: uppercase;
+}
+
+.agentName {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0a2540;
+  margin-bottom: 2px;
+}
+
+.agentEmail {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Vehicle Info */
+.vehicleInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vehicleType {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0a2540;
+}
+
+.vehicleNumber {
+  font-size: 11px;
+  color: #6b7280;
+  background: #f3f4f6;
+  padding: 1px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  width: fit-content;
+}
+
+/* Delivery Stats */
+.deliveryStats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.deliveryCount {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0a2540;
+}
+
+.assignedBadge {
+  font-size: 10px;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 1px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+/* Actions */
+.viewLink {
+  background: none;
+  border: none;
+  color: #0a2540;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 12px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.viewLink:hover {
+  background: #f0f4fa;
+  color: #ff6b00;
+}
+
+.addButtonDiv {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: solid 1px red;
+}
+
+/* Add Button */
+.addButton {
+  display: flex;
+  align-items: center;
+  padding: 7px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.addButton:hover {
+  color: var(--orange);
+}
+
+/* Status Badge Colors - Override if needed */
+.statusActive {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.statusInactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.statusBusy {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .page {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .searchWrap {
+    min-width: 100%;
+  }
+
+  .nameCell {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .avatarWrapper {
+    display: none;
+  }
+
+  .deliveryStats {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .deliveryCount {
+    font-size: 14px;
+  }
+
+  .vehicleInfo {
+    gap: 4px;
+  }
+
+  .viewLink {
+    font-size: 13px;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 12px;
+  }
+
+  .agentName {
+    font-size: 13px;
+  }
+
+  .agentEmail {
+    font-size: 11px;
+  }
+
+  .vehicleType {
+    font-size: 12px;
+  }
+
+  .deliveryCount {
+    font-size: 13px;
+  }
+
+  .viewLink {
+    font-size: 12px;
+  }
+}
+
+/* Optional: Add subtle hover effect for table rows */
+.rowHover {
+  transition: background-color 0.2s;
+}
+
+.rowHover:hover {
+  background-color: #f8fafc;
+}
+
+/* Optional: Tooltip for delivery stats */
+.deliveryStats {
+  position: relative;
+}
+
+.deliveryStats:hover .deliveryTooltip {
+  display: block;
+}
+
+.deliveryTooltip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0a2540;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.deliveryTooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #0a2540;
+}
+
+/* Optional: Animation for status changes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.statusBadge {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Optional: Custom scrollbar for the table */
+.tableWrapper::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.tableWrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.tableWrapper::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.tableWrapper::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Optional: Loading shimmer effect */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 1.5s infinite;
+}

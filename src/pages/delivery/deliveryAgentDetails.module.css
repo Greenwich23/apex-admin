@@ -1,0 +1,460 @@
+/* pages/admin/delivery/DeliveryAgentDetails.module.css */
+
+.page {
+  padding: 24px;
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0a2540;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: #ff6b00;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Profile Card */
+.profileHeader {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.avatarSection {
+  flex-shrink: 0;
+}
+
+.avatarLarge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: solid 1px red;
+}
+
+.avatarPlaceholderLarge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e8edf5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 32px;
+  color: #0a2540;
+  border: solid 1px red;
+}
+
+.profileInfo {
+  flex: 1;
+  min-width: 200px;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0a2540;
+  margin: 0 0 8px 0;
+}
+
+.contactInfo {
+  display: flex;
+  gap: 16px;
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.metaInfo {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #6b7280;
+  background: #f3f4f6;
+  padding: 4px 12px;
+  border-radius: 16px;
+}
+
+.profileActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  margin-left: auto;
+}
+
+/* Rating Section */
+.ratingSection {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f4fa;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ratingLabel {
+  font-weight: 500;
+  color: #0a2540;
+}
+
+.ratingStars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.starFilled {
+  color: #f59e0b;
+  font-size: 18px;
+}
+
+.starEmpty {
+  color: #d1d5db;
+  font-size: 18px;
+}
+
+.ratingValue {
+  margin-left: 8px;
+  font-weight: 600;
+  color: #0a2540;
+}
+
+/* Section Header */
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0a2540;
+  margin: 0;
+}
+
+/* Order Table Overrides */
+.orderRef {
+  font-weight: 600;
+  color: #0a2540;
+}
+
+.customerName {
+  font-weight: 500;
+  color: #0a2540;
+}
+
+.customerPhone {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.addressCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cityState {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.deliveryStatusBadge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.statusSelect {
+  min-width: 130px;
+}
+
+.completedLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+/* Inactive Warning */
+.inactiveWarning {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #fef3c7;
+  border-radius: 8px;
+  color: #92400e;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+/* Completed Orders List */
+.completedList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.completedItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.completedItem:hover {
+  background: #f1f5f9;
+}
+
+.completedOrderInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.completedCustomer {
+  color: #4a6a8a;
+  font-size: 14px;
+}
+
+.completedTotal {
+  font-weight: 600;
+  color: #0a2540;
+}
+
+.completedStatus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.deliveredBadge {
+  color: #10b981;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.failedBadge {
+  color: #ef4444;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.completedDate {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Modal */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalContent {
+  background: white;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f4fa;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0a2540;
+}
+
+.modalClose {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.modalClose:hover {
+  background: #f3f4f6;
+  color: #0a2540;
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.modalSubtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0 0 20px 0;
+}
+
+.orderSelect {
+  margin-bottom: 20px;
+}
+
+.selectedOrderPreview {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.previewLabel {
+  font-weight: 600;
+  color: #0a2540;
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.previewCard p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #4a6a8a;
+}
+
+.previewCard strong {
+  color: #0a2540;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #f0f4fa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .profileHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profileActions {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .contactInfo {
+    justify-content: center;
+  }
+
+  .metaInfo {
+    justify-content: center;
+  }
+
+  .sectionHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .statusSelect {
+    min-width: 100%;
+  }
+
+  .completedItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .completedOrderInfo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .completedStatus {
+    flex-wrap: wrap;
+  }
+
+  .modalContent {
+    margin: 10px;
+  }
+
+  .modalHeader h3 {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,177 @@
+/* pages/admin/delivery/PendingDeliveries.module.css */
+
+.page {
+  padding: 24px;
+  width: 100%;
+}
+
+.phone {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.city {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.viewProofBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #374151;
+}
+
+.viewProofBtn:hover {
+  background: #e5e7eb;
+}
+
+.verifyBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+}
+
+.approveBtn {
+  background: #10b981;
+}
+
+.approveBtn:hover {
+  background: #059669;
+}
+
+.rejectBtn {
+  background: #ef4444;
+}
+
+.rejectBtn:hover {
+  background: #dc2626;
+}
+
+/* Modal Styles */
+.verifyModal {
+  padding: 8px 0;
+}
+
+.verifyModal p {
+  color: #4a6a8a;
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.proofPreview {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.proofPreview h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.proofImage {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.deliveryNotes {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.deliveryNotes h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.deliveryNotes p {
+  margin: 0;
+  color: #4a6a8a;
+  font-size: 14px;
+}
+
+.field {
+  margin: 16px 0;
+}
+
+.fieldLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0a2540;
+  margin-bottom: 6px;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #0a2540;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .verifyBtn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .viewProofBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}

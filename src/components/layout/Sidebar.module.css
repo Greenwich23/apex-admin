@@ -1,0 +1,55 @@
+.sidebar {
+  height: 100%;
+  width: 250px;
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.wordmark {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  padding: var(--space-lg) var(--space-lg);
+}
+
+.wordmarkOrange {
+  color: var(--orange);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 var(--space-sm);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 12px var(--space-md);
+  border-radius: var(--radius-sm);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.navLink:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--white);
+}
+
+.navLinkActive {
+  background: rgba(255, 122, 0, 0.12);
+  border-left-color: var(--orange);
+  color: var(--white);
+}
+
+.navIcon {
+  flex-shrink: 0;
+}

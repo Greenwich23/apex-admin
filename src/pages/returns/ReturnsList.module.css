@@ -1,0 +1,597 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.orderRef {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  color: var(--text-soft);
+  letter-spacing: 0.02em;
+}
+
+.reason {
+  display: block;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.reviewLink {
+  background: none;
+  border: none;
+  color: var(--orange);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.reviewLink:hover {
+  color: var(--orange-dark);
+}
+
+/* drawer */
+.drawerContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.summaryRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.summaryLabel {
+  font-size: 12px;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.summaryValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.muted {
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.reasonText {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.itemThumb {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--text-soft);
+  flex-shrink: 0;
+}
+
+.itemThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemName {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.itemQty {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: var(--space-md);
+}
+
+.fieldLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.optional {
+  color: var(--text-soft);
+  font-weight: 400;
+}
+
+.required {
+  color: var(--error);
+  font-weight: 400;
+}
+
+.amountRange {
+  display: flex;
+  gap: 10px;
+}
+
+.textarea {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--text);
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s ease;
+}
+
+.textarea:focus {
+  border-color: var(--orange);
+}
+
+.fieldError {
+  font-size: 12px;
+  color: var(--error);
+}
+
+.actionHint {
+  font-size: 12px;
+  color: var(--text-soft);
+  margin-top: var(--space-sm);
+}
+
+.refundModal {
+  padding: 8px 0;
+}
+
+.refundInfo {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.refundInfo p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.fieldLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0a2540;
+  margin-bottom: 6px;
+}
+
+.helperText {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #0a2540;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #0a2540;
+}
+
+.refundWarning {
+  background: #fef3c7;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.refundWarning p {
+  margin: 4px 0;
+  color: #92400e;
+  font-size: 14px;
+}
+
+.warningNote {
+  font-size: 13px !important;
+  opacity: 0.8;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  width: 100%;
+}
+
+.actionHint {
+  font-size: 13px;
+  color: #6b7280;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+  margin: 8px 0 16px;
+}
+
+.required {
+  color: #ef4444;
+  font-size: 12px;
+}
+
+.optional {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* pages/admin/returns/ReturnsList.module.css - Add/Update these styles */
+
+/* Order Total Section */
+.orderTotalSection {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.orderTotalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.orderTotalLabel {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.orderTotalValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0a2540;
+}
+
+.selectedItemsTotal {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.refundTotalValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #059669;
+}
+
+.orderTotalDivider {
+  border-top: 1px dashed #d1d5db;
+  margin: 4px 0;
+}
+
+.orderTotalNote {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #fef3c7;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #92400e;
+}
+
+/* Partial Refund Note */
+.partialRefundNote {
+  margin-top: 6px;
+  padding: 6px 12px;
+  background: #fef3c7;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #92400e;
+}
+
+/* pages/admin/returns/ReturnsList.module.css - Add these styles */
+
+.actionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.refundButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #059669;
+  color: white;
+  border: none;
+}
+
+.refundButton:hover:not(:disabled) {
+  background: #047857;
+}
+
+.refundButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.refundedBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: #d1fae5;
+  color: #065f46;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* pages/admin/returns/ReturnsList.module.css - Add these styles */
+
+/* Pickup Info */
+.pickupInfo {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.pickupInfo h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #0a2540;
+}
+
+.pickupAgentCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pickupAgentAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e8edf5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.pickupAgentAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pickupAgentName {
+  font-weight: 600;
+  color: #0a2540;
+  margin: 0;
+}
+
+.pickupAgentPhone {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 2px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Assign Driver Button */
+.assignDriverBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+}
+
+.assignDriverBtn:hover:not(:disabled) {
+  background: #7c3aed;
+}
+
+/* Assign Driver Modal */
+.assignDriverModal {
+  padding: 8px 0;
+}
+
+.modalSubtitle {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0 0 16px 0;
+}
+
+.agentList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.agentCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.agentCard:hover {
+  border-color: #8b5cf6;
+  background: #f8fafc;
+}
+
+.agentSelected {
+  border-color: #8b5cf6;
+  background: #f3f0ff;
+}
+
+.agentInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agentAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.agentAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.agentName {
+  font-weight: 600;
+  color: #0a2540;
+  margin: 0;
+}
+
+.agentDetails {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 2px 0 0;
+}
+
+.agentStats {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 2px 0 0;
+}
+
+.agentCheck {
+  color: #8b5cf6;
+}
+
+.noAgents {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.noAgents h4 {
+  color: #0a2540;
+  margin: 8px 0 4px;
+}
+
+.noAgents p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.loadingState {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.loadingState .spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #8b5cf6;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 8px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
